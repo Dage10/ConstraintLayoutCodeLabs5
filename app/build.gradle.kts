@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.daviddam.constraintlayoutcodelabs5"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.daviddam.constraintlayoutcodelabs5"
@@ -32,6 +32,10 @@ android {
     }
     kotlinOptions {
         jvmTarget = "11"
+    }
+
+    buildFeatures {
+        viewBinding = true
     }
 }
 
